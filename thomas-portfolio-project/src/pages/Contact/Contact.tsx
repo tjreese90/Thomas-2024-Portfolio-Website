@@ -83,7 +83,7 @@ const Contact = () => {
 						setFormStatus({
 							kind: 'error',
 							message:
-								'Couldn\'t send the message. Email ThomasReeseCareers@gmail.com directly?',
+								'Couldn\'t send the message. Email thomas18reese@gmail.com directly?',
 						});
 					},
 				);
@@ -358,10 +358,10 @@ const Contact = () => {
 						Pacific Time (UTC−8 / −7)
 					</p>
 					<a
-						href='mailto:ThomasReeseCareers@gmail.com'
+						href='mailto:thomas18reese@gmail.com'
 						className='contact__locationEmail'
 					>
-						ThomasReeseCareers@gmail.com
+						thomas18reese@gmail.com
 					</a>
 					<div className='contact__locationLinks'>
 						<a

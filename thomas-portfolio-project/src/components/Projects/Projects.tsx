@@ -41,7 +41,7 @@ const Project = () => {
 						<img
 							className='project__img'
 							src='/images/project-traderdan.png'
-							alt='TraderDan dashboard — Fleet Command view with 14-agent AI team'
+							alt='TraderDan dashboard — Fleet Command view'
 						/>
 						<span className='project__imgOverlay' aria-hidden='true'>
 							<svg width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2.2'>
@@ -67,11 +67,10 @@ const Project = () => {
 						</h3>
 						<div className='project__descriptionContainer'>
 							<p className='project__description'>
-								A production trading system orchestrated by a 14-agent AI
-								team. Built on a TradeLocker integration with a backtest
-								engine, signal generator, webhook execution server, prop-firm
-								risk engine, news filter, and a Next.js dashboard for live
-								monitoring across five active accounts.
+								An automated trading platform with AI agents for research and
+								monitoring. Built on TradeLocker with a FastAPI execution
+								server, risk limits, a news filter, a Next.js dashboard and
+								more than 7,000 automated tests.
 							</p>
 							<ul className='project__tags'>
 								{['Python', 'Next.js', 'FastAPI', 'PostgreSQL', 'Anthropic Claude', 'Optuna', 'ChromaDB'].map((t) => (
@@ -321,10 +320,10 @@ const Project = () => {
 								TraderDan — Automated Trading System
 							</div>
 							<p className='projectResp__cardBodyDescription'>
-								Production trading system orchestrated by a 14-agent AI team.
-								Built on TradeLocker with a FastAPI webhook execution server,
-								prop-firm risk engine, eval harness, ChromaDB memory, and a
-								Next.js dashboard for live monitoring.
+								Automated trading platform with AI agents for research and
+								monitoring. Built on TradeLocker with a FastAPI execution
+								server, risk limits, a Next.js dashboard and more than 7,000
+								automated tests.
 							</p>
 						</div>
 						<div className='projectResp__cardFooter'>
