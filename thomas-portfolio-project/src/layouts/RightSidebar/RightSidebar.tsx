@@ -7,7 +7,7 @@ const RightSideBar = () => (
 		<div className='right__main'>
 			<div>
 				<Link to='/contact' className='right__email'>
-					ThomasReeseCareers@gmail.com
+					thomas18reese@gmail.com
 				</Link>
 			</div>
 			<div className='right__line' />
