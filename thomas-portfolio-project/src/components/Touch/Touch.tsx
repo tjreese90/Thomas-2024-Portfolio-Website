@@ -14,9 +14,9 @@ const workExperience = [
 		duration: 'Nov 2024 - Present',
 		icon: 'fas fa-rocket',
 		techStack:
-			'Rails, Ember.js, React 19, TypeScript, AWS Bedrock, Model Context Protocol, Pulumi, Cerbos',
+			'Rails, Ember.js, React 19, TypeScript, Python, AWS Bedrock, Model Context Protocol, Playwright',
 		description:
-			"At Envoy I'm a full-stack engineer on the Visitor Management product, ranging between Python for AI infra, TypeScript + React 19 on the front-end, and Ruby on Rails on the back-end. Most of my time goes into the AI features the product is built around — I built Codebase Intelligence, the internal RAG system our engineers use to search the monorepo through Claude, and designed AgentLock, the authorization layer that governs the 14 agentic AI tools we ship to customers. I'm also leading the incremental migration of our dashboard from Ember/Glimmer to React 19, with feature work and customer fixes (Blue Origin, Tesla, NVIDIA among them) shipping in parallel.",
+			"At Envoy I'm a full-stack engineer on the Visitor Management product, working in Python for AI infrastructure, TypeScript and React 19 on the front-end, and Ruby on Rails on the back-end. I built Codebase Intelligence, a code search system that lets engineers ask about roughly 300 internal repositories in plain English through Claude. Adding a language-model ranking step raised how often the right result comes first from 74% to 87.5% on our test set. I also led a cleanup that retired 884 feature flags across 58 repositories, and I move product pages from Ember to React 19 alongside feature work and customer fixes.",
 	},
 	{
 		company: 'Sprout Social',
@@ -33,9 +33,9 @@ const workExperience = [
 		role: 'Software Engineering Intern',
 		duration: 'May 2021 - Nov 2021',
 		icon: 'fas fa-graduation-cap',
-		techStack: 'React, Redux, CSS, JavaScript, Applitools',
+		techStack: 'React, Redux, CSS, JavaScript',
 		description:
-			"Summer-into-fall internship embedded with ABC News and ESPN front-end teams. I shipped React and responsive-CSS fixes across multiple ABC News station sites and built ESPN's Banner-Maker — a reusable React + Redux tool that integrated team and player APIs to cut editorial banner-creation time substantially. On the consumer side I owned the React front-end for a Student Loan Refinance product, and worked with Applitools on the WCAG accessibility audit that gave me my first real exposure to a11y as an engineering discipline rather than a checklist.",
+			"Summer-into-fall internship embedded with ABC News and ESPN front-end teams. I shipped React and responsive-CSS fixes across multiple ABC News station sites and built ESPN's Banner-Maker — a reusable React + Redux tool that integrated team and player APIs to cut editorial banner-creation time substantially.",
 	},
 	{
 		company: 'Credit Karma',
@@ -52,7 +52,7 @@ const personalProjects = [
 	{
 		name: 'TraderDan — Automated Trading System',
 		description:
-			"A production trading system managing real capital across five active prop-firm accounts. Built around TradeLocker integration, a FastAPI webhook execution server with prop-firm risk gates, a 14-agent AI team led by an OpenClaw CEO orchestrator (Anthropic Claude tool use), an eval harness with drift detection, semantic memory in ChromaDB, and a Next.js 15 dashboard for live monitoring.",
+			"An automated trading platform built around TradeLocker, with a FastAPI execution server and risk limits, a team of AI agents for research and monitoring, an evaluation harness, a Next.js dashboard and more than 7,000 automated tests. A test gate checks strategies against random trades.",
 		link: 'https://github.com/tjreese90',
 	},
 	{
