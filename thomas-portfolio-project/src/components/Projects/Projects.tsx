@@ -184,6 +184,11 @@ const Project = () => {
 								The app validates the JSON and retries
 								with feedback. Next.js, TypeScript,
 								PostgreSQL, Drizzle and Stripe.
+							<br />
+							<br />
+							By Thomas Reese, built on Judy Gab's AI form builder tutorial.
+							My part: moving it to Gemini, plus the checks and retries that
+							catch incomplete forms.
 							</p>
 							<ul className='project__tags'>
 								{['Next.js', 'TypeScript', 'Gemini AI', 'PostgreSQL', 'Drizzle', 'Stripe'].map((t) => (
@@ -365,6 +370,11 @@ const Project = () => {
 								Describe a form and Gemini drafts it. The app
 								validates the JSON and retries with feedback.
 								Next.js, TypeScript, PostgreSQL, Drizzle and Stripe.
+							<br />
+							<br />
+							By Thomas Reese, built on Judy Gab's AI form builder tutorial.
+							My part: moving it to Gemini, plus the checks and retries that
+							catch incomplete forms.
 							</p>
 						</div>
 						<div className='projectResp__cardFooter'>
