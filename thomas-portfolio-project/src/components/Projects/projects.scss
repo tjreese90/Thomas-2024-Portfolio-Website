@@ -140,6 +140,21 @@
 		}
 	}
 
+	// Cards without a picture: text only, at its natural height
+	&__section--text {
+		min-height: 0;
+
+		.project__left1,
+		.project__right {
+			flex: 1 1 100% !important;
+			text-align: left;
+		}
+
+		.project__descriptionContainer { position: static; }
+		.project__description { width: auto; }
+		.project__icons { justify-content: flex-start; }
+	}
+
 	&__left {
 		flex: 0 0 60%;
 
@@ -359,11 +374,11 @@
 			}
 
 			&2 {
-				background: url('../../assets/images/2.png') center/cover;
+				background: var(--surface);
 			}
 
 			&3 {
-				background: url('../../assets/images/3.png') center/cover;
+				background: var(--surface);
 			}
 
 			&:hover {
