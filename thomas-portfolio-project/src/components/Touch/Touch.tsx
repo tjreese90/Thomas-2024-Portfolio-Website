@@ -58,7 +58,7 @@ const personalProjects = [
 	{
 		name: 'Workout Tracker — React Native',
 		description:
-			'A React Native fitness tracker with user authentication, activity logging, and data visualization. Designed for quick daily check-ins and trend review.',
+			'A React Native app for tracking workouts. The repo holds only a README so far, not the app code.',
 		link: 'https://github.com/tjreese90/Workout-Tracker-Native-App',
 	},
 ];
