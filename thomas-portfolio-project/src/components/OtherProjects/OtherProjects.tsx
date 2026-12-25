@@ -5,23 +5,23 @@ const projects = [
 	{
 		title: 'AI Form Builder Web App',
 		description:
-			'AI-assisted form builder with drag-and-drop fields and LLM-powered field suggestions. Generates mobile-responsive forms from natural-language prompts.',
+			'Describe a form and Gemini drafts it. The app validates the JSON and retries with feedback. Next.js, TypeScript, PostgreSQL, Drizzle and Stripe.',
 		link: 'https://github.com/tjreese90/AI-Form-Builder-Web-App',
-		tags: ['TypeScript', 'React', 'AI Form Generation', 'Drag-and-Drop'],
+		tags: ['Next.js', 'TypeScript', 'Gemini API', 'PostgreSQL'],
 	},
 	{
 		title: 'XAUUSD Backtester',
 		description:
-			'Python backtesting framework for gold (XAUUSD) trading strategies — bar-by-bar replay, position sizing, drawdown analysis, and equity-curve plots feeding the TraderDan signal lab.',
+			'A Python backtester for gold (XAUUSD) trading strategies. The repo holds a README and the Python setup so far, not the backtester code.',
 		link: 'https://github.com/tjreese90/XAUUSD-Back-tester',
 		tags: ['Python', 'Pandas', 'Backtesting', 'Quant'],
 	},
 	{
 		title: 'Space Miner — Idle Game',
 		description:
-			'TypeScript idle game with fleet management, planet exploration, and resource economy. Build mining ships, upgrade them, and balance idle accrual against active strategy.',
+			'A small idle game about building a mining fleet. SvelteKit and Tailwind.',
 		link: 'https://github.com/tjreese90/space-miner',
-		tags: ['TypeScript', 'Game Mechanics', 'State Management', 'React'],
+		tags: ['SvelteKit', 'Tailwind', 'Game Mechanics', 'State Management'],
 	},
 	{
 		title: 'AI and Metaverse Engagement Landing Page',
@@ -31,25 +31,25 @@ const projects = [
 		tags: ['Framer Motion', 'React', 'JavaScript', 'CSS'],
 	},
 	{
-		title: '3D Clothing Store with AI Integration',
+		title: '3D Clothing Store',
 		description:
-			'Interactive 3D clothing store that integrates the Gemini API so users can generate custom 3D shirt designs.',
+			'A 3D shirt customizer in React and Three.js.',
 		link: 'https://github.com/tjreese90/3D-Clothing-Store',
-		tags: ['Three.js', 'React Three Fiber', 'Gemini API', 'JavaScript'],
+		tags: ['Three.js', 'React Three Fiber', 'React', 'JavaScript'],
 	},
 	{
 		title: 'Connect 4 AI Web App',
 		description:
-			'Connect 4 game with Minimax-based difficulty modes, a Gemini-powered hint system, and a leaderboard.',
+			'Play against Gemini or a minimax opponent that looks five moves ahead. Next.js and TypeScript.',
 		link: 'https://github.com/tjreese90/Connect-4-Web-App',
-		tags: ['Gemini API', 'Minimax', 'React', 'Node.js'],
+		tags: ['Gemini API', 'Minimax', 'Next.js', 'TypeScript'],
 	},
 	{
 		title: '3D Earth Simulation',
 		description:
-			'A 3D Earth built with Three.js: orbital camera, atmospheric scattering, and texture-mapped globe.',
+			'A 3D Earth built with Three.js: planes circle a textured globe, with a day and a night view.',
 		link: 'https://github.com/tjreese90/3D-Earth',
-		tags: ['Three.js', 'JavaScript', 'WebGL', 'CSS'],
+		tags: ['Three.js', 'TypeScript', 'WebGL', 'Next.js'],
 	},
 	{
 		title: 'World Clock Widget',
