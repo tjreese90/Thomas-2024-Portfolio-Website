@@ -153,6 +153,9 @@
 		.project__descriptionContainer { position: static; }
 		.project__description { width: auto; }
 		.project__icons { justify-content: flex-start; }
+
+		// The card above can run past its own height, so leave room for it
+		:not(&) + & { margin-top: 14rem; }
 	}
 
 	&__left {
