@@ -161,7 +161,7 @@ const Project = () => {
 			
 
 			
-				<article className='project__section' onMouseMove={handleSpotlight} onMouseLeave={handleSpotlightLeave}>
+				<article className='project__section project__section--text' onMouseMove={handleSpotlight} onMouseLeave={handleSpotlightLeave}>
 					<div className='project__left1'>
 						<p className='project__headingTertiary'>Featured Project</p>
 						<span className='project__status project__status--live'>
@@ -205,47 +205,11 @@ const Project = () => {
 							</div>
 						</div>
 					</div>
-					<a
-						className='project__right project__imgLink'
-						href='https://github.com/tjreese90/AI-Form-Builder-Web-App'
-						target='_blank'
-						rel='noreferrer'
-						aria-label='View AI Form Builder source on GitHub (opens in new tab)'
-					>
-						<img
-							className='project__img'
-							src='/images/project-2.png'
-							alt='AI Form Builder — Gemini-powered dynamic form generator'
-						/>
-						<span className='project__imgOverlay' aria-hidden='true'>
-							<svg width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2.2'>
-								<path d='M14 3h7v7M10 14L21 3M21 14v7H3V3h7' />
-							</svg>
-						</span>
-					</a>
 				</article>
 			
 
 			
-				<article className='project__section project__section3' onMouseMove={handleSpotlight} onMouseLeave={handleSpotlightLeave}>
-					<a
-						className='project__left project__imgLink'
-						href='https://github.com/tjreese90/UFC-Blog-Web-App'
-						target='_blank'
-						rel='noreferrer'
-						aria-label='View UFC Fight Prediction Generator source on GitHub (opens in new tab)'
-					>
-						<img
-							className='project__img'
-							src='/images/project-3.png'
-							alt='UFC Fight Prediction Generator'
-						/>
-						<span className='project__imgOverlay' aria-hidden='true'>
-							<svg width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2.2'>
-								<path d='M14 3h7v7M10 14L21 3M21 14v7H3V3h7' />
-							</svg>
-						</span>
-					</a>
+				<article className='project__section project__section3 project__section--text' onMouseMove={handleSpotlight} onMouseLeave={handleSpotlightLeave}>
 					<div className='project__right'>
 						<p className='project__headingTertiary'>Featured Project</p>
 						<span className='project__status project__status--wip'>
