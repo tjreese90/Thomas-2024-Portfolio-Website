@@ -84,7 +84,7 @@ export const TOPICS: Topic[] = [
 	{
 		keywords: /\b(project|portfolio|github|side project)\b/i,
 		answer:
-			"Beyond his work at Envoy, his standout side project is TraderDan, an automated trading platform with AI research agents and more than 7,000 tests. He also has Blue Ridge Canine Academy (a full-stack scheduling/payments platform), an AI Form Builder (Gemini-powered React app), and a UFC Fight Prediction Generator. All four are featured on this site with links to GitHub or the live deployment.",
+			"Beyond his work at Envoy, his standout side project is TraderDan, an automated trading platform with AI research agents and more than 7,000 tests. He also has Blue Ridge Canine Academy (a full-stack scheduling/payments platform), an AI Form Builder (a Next.js app where Gemini drafts the form), and a UFC Fight Prediction Generator that is still in development. All four are featured on this site with links to GitHub or the live deployment.",
 	},
 	{
 		keywords: /\b(open to work|hiring|opportunit|available|looking)\b/i,
