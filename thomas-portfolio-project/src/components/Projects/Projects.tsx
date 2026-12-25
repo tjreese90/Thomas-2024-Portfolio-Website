@@ -166,7 +166,7 @@ const Project = () => {
 						<p className='project__headingTertiary'>Featured Project</p>
 						<span className='project__status project__status--live'>
 							<span className='project__statusDot' aria-hidden='true' />
-							Live
+							On GitHub
 						</span>
 						<h3 className='project__headingSecondary'>
 							<a
@@ -180,13 +180,13 @@ const Project = () => {
 						</h3>
 						<div className='project__descriptionContainer project__descriptionContainer1'>
 							<p className='project__description'>
-								A full-stack React app that uses Gemini to generate custom
-								forms from natural-language prompts. Node.js + Express.js
-								backend with MongoDB for persistence, plus a clean React
-								frontend for the form-builder UX.
+								Describe a form and Gemini drafts it.
+								The app validates the JSON and retries
+								with feedback. Next.js, TypeScript,
+								PostgreSQL, Drizzle and Stripe.
 							</p>
 							<ul className='project__tags'>
-								{['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Gemini AI', 'SCSS'].map((t) => (
+								{['Next.js', 'TypeScript', 'Gemini AI', 'PostgreSQL', 'Drizzle', 'Stripe'].map((t) => (
 									<li key={t}>{t}</li>
 								))}
 							</ul>
@@ -238,7 +238,7 @@ const Project = () => {
 						<img
 							className='project__img'
 							src='/images/project-3.png'
-							alt='UFC Fight Prediction Generator — ML-driven matchup predictor'
+							alt='UFC Fight Prediction Generator'
 						/>
 						<span className='project__imgOverlay' aria-hidden='true'>
 							<svg width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2.2'>
@@ -264,10 +264,10 @@ const Project = () => {
 						</h3>
 						<div className='project__descriptionContainer'>
 							<p className='project__description'>
-								A fight-prediction app powered by the UFC MMA V2 API. It
-								combines historical fight data with a machine-learning model
-								to produce per-matchup outcome estimates, surfaced through a
-								React + Vite frontend with MongoDB-backed match history.
+								An app for predicting UFC fight results from past
+								fight data. It is still in development, and the repo
+								holds only a README so far, not
+								the app code.
 							</p>
 							<ul className='project__tags'>
 								{['React.js', 'Node.js', 'Vite.js', 'MongoDB', 'UFC MMA V2 API', 'SCSS/SASS'].map((t) => (
@@ -398,14 +398,14 @@ const Project = () => {
 								AI Form Builder
 							</div>
 							<p className='projectResp__cardBodyDescription'>
-								Full-stack React app that uses Gemini to generate custom forms
-								from natural-language prompts. Node.js + Express backend,
-								MongoDB persistence, clean React UI for the form-builder UX.
+								Describe a form and Gemini drafts it. The app
+								validates the JSON and retries with feedback.
+								Next.js, TypeScript, PostgreSQL, Drizzle and Stripe.
 							</p>
 						</div>
 						<div className='projectResp__cardFooter'>
 							<ul className='projectResp__tags'>
-								{['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Gemini AI', 'SCSS/SASS'].map((t) => (
+								{['Next.js', 'TypeScript', 'Gemini AI', 'PostgreSQL', 'Drizzle', 'Stripe'].map((t) => (
 									<li key={t}>{t}</li>
 								))}
 							</ul>
@@ -436,10 +436,10 @@ const Project = () => {
 								UFC Fight Prediction Generator
 							</div>
 							<p className='projectResp__cardBodyDescription'>
-								A fight-prediction app powered by the UFC MMA V2 API.
-								Combines historical fight data with an ML model to produce
-								per-matchup outcome estimates, surfaced through a React + Vite
-								frontend with MongoDB-backed history.
+								An app for predicting UFC fight results from past
+								fight data. It is still in development, and the repo
+								holds only a README so far, not
+								the app code.
 							</p>
 						</div>
 						<div className='projectResp__cardFooter'>
