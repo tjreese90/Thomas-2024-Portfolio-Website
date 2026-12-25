@@ -237,6 +237,9 @@ const Project = () => {
 								fight data. It is still in development, and the repo
 								holds only a README so far, not
 								the app code.
+							<br />
+							<br />
+							By Thomas Reese. I built all of it myself.
 							</p>
 							<ul className='project__tags'>
 								{['React.js', 'Node.js', 'Vite.js', 'MongoDB', 'UFC MMA V2 API', 'SCSS/SASS'].map((t) => (
@@ -414,6 +417,9 @@ const Project = () => {
 								fight data. It is still in development, and the repo
 								holds only a README so far, not
 								the app code.
+							<br />
+							<br />
+							By Thomas Reese. I built all of it myself.
 							</p>
 						</div>
 						<div className='projectResp__cardFooter'>
